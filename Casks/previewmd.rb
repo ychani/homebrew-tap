@@ -1,6 +1,3 @@
-# Draft cask for the ychani/homebrew-tap repository (Casks/previewmd.rb).
-# On each release: bump `version`, then set `sha256` to the output of
-#   shasum -a 256 dist/PreviewMD-<version>.dmg
 cask "previewmd" do
   version "0.5.3"
   sha256 "571b3c28a64bc8346cb57dcda6ae288b10821dd706eabafe486111a997a0ceb9"
